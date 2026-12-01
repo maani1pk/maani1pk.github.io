@@ -47,6 +47,15 @@
     "linkLabel": "Official game site"
   },
   {
+    "id": "yummy-kitchen", "name": "Yummy Kitchen: Cooking Games", "featured": true, "page": "/yummy-kitchen/",
+    "cats": ["games"], "status": "soon", "statusLabel": "Coming soon · Google Play & App Store", "owner": "personal",
+    "platforms": ["Android", "iOS (iPhone & iPad)"], "tech": ["Unity", "C#", "Unity IAP", "Google AdMob (child-directed)"], "role": "Solo developer",
+    "tagline": "Cook, serve and decorate yummy food.",
+    "desc": "Kids cooking game with 17 hand-made recipes (burgers, pizza, pancakes, juice, cakes and more) and a Restaurant mode where customers order and you earn coins. Plays offline, with family-friendly ads and a one-time Remove Ads purchase.",
+    "img": "/assets/img/projects/banners/yummy-kitchen.jpg", "fit": "cover", "alt": "Yummy Kitchen: cooking games for kids",
+    "linkLabel": "Official game site"
+  },
+  {
     "id": "tsf-kids-learn-and-trace", "name": "TSF Kids Learn and Trace", "featured": true, "page": "/tsf-kids-learn-and-trace/",
     "cats": ["apps"], "status": "soon", "statusLabel": "Coming soon · App Store", "owner": "personal",
     "platforms": ["iOS (iPhone & iPad)", "Android"], "tech": ["Unity", "C#", "Store billing (no ads)"], "role": "Solo developer",
