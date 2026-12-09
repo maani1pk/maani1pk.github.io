@@ -1,6 +1,6 @@
 [
   {
-    "id": "skyfang", "name": "Skyfang: Airplane Games", "featured": true, "page": "/work/skyfang/",
+    "id": "skyfang", "name": "Skyfang: Warplane Air Combat", "featured": true, "page": "/work/skyfang/",
     "cats": ["games"], "status": "released", "statusLabel": "Published · App Store", "owner": "vimersive",
     "platforms": ["iOS (iPhone & iPad)"], "tech": ["Unity", "C#"], "role": "Mobile game development",
     "tagline": "Arcade air combat for iPhone and iPad.",
