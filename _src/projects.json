@@ -4,7 +4,7 @@
     "cats": ["games"], "status": "released", "statusLabel": "Published · App Store", "owner": "vimersive",
     "platforms": ["iOS (iPhone & iPad)"], "tech": ["Unity", "C#"], "role": "Mobile game development",
     "tagline": "Arcade air combat for iPhone and iPad.",
-    "desc": "Arcade air combat for iPhone and iPad: 38 missions across 8 worlds, multi-phase boss fights and 6 upgradable jets.",
+    "desc": "Arcade air combat for iPhone and iPad: 40 missions across 10 worlds, multi-phase boss fights and 13 upgradable jets.",
     "img": "/assets/img/skyfang/boss.jpg", "fit": "cover", "alt": "Skyfang boss aircraft battle",
     "linkLabel": "Read the case study",
     "store": "https://apps.apple.com/us/app/skyfang-airplane-games/id6825618120", "storeName": "App Store"
