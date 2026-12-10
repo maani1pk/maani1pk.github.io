@@ -111,7 +111,7 @@ a.store.live small { color: var(--cyan); }
 .fine { margin: 16px 0 0; color: var(--muted); font-size: 14px; }
 
 .phone {
-  position: relative; width: min(300px, 74vw); margin: 0 auto; aspect-ratio: 9 / 16;
+  position: relative; width: min(300px, 74vw); margin: 0 auto; aspect-ratio: 9 / 19.5;
   border-radius: 36px; padding: 10px; background: linear-gradient(160deg, #2a2440, #0d0b14);
   box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08), 0 30px 80px rgba(0, 0, 0, 0.6), 0 0 90px rgba(255, 62, 165, 0.22);
 }
@@ -180,7 +180,7 @@ h2 { margin: 0; font-size: clamp(30px, 6vw, 46px); line-height: 1.08; font-weigh
 /* gallery */
 .gallery { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(180px, 220px); gap: 14px; overflow-x: auto; padding-bottom: 14px; scroll-snap-type: x mandatory; }
 .gallery button { padding: 0; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; background: #000; cursor: zoom-in; scroll-snap-align: start; }
-.gallery img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; }
+.gallery img { width: 100%; aspect-ratio: 9 / 19.5; object-fit: cover; }
 .gallery::-webkit-scrollbar { height: 8px; } .gallery::-webkit-scrollbar-thumb { background: #2c2740; border-radius: 8px; }
 .caption-note { color: var(--muted); font-size: 14px; margin: 10px 0 0; }
 

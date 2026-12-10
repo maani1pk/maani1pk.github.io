@@ -27,14 +27,14 @@
     "store": "https://apps.apple.com/us/app/tennis-ball-master-3d/id6754083207", "storeName": "App Store"
   },
   {
-    "id": "bandpulse", "name": "BandPulse: Piano Rhythm Game", "featured": true, "page": "/bandpulse/",
+    "id": "bandpulse", "name": "Band Beat: Music Rhythm Game", "featured": true, "page": "/bandpulse/",
     "cats": ["games"], "status": "released", "statusLabel": "Published · App Store & AppGallery", "owner": "personal",
     "platforms": ["iOS (iPhone & iPad)", "Android (HUAWEI AppGallery)"], "tech": ["Unity", "C#", "DSP-clock rhythm engine"], "role": "Solo developer",
     "tagline": "One song, every instrument.",
-    "desc": "Rhythm game for iPhone and iPad: one song, every instrument (piano, guitar, drums and DJ), 12 original songs and a 60-level World Tour. Also out on HUAWEI AppGallery for Android.",
-    "img": "/assets/img/projects/banners/bandpulse.jpg", "fit": "cover", "alt": "BandPulse: One song. Every instrument.",
+    "desc": "Formerly BandPulse. Rhythm game for iPhone and iPad: one song, every instrument (piano, guitar, drums and DJ), 12 original songs and a 60-level World Tour, now with optional Remove Ads and coin packs. Also out on HUAWEI AppGallery for Android.",
+    "img": "/assets/img/projects/banners/bandpulse.jpg", "fit": "cover", "alt": "Band Beat: One song. Every instrument.",
     "linkLabel": "Official game site",
-    "store": "https://apps.apple.com/us/app/bandpulse-piano-rhythm-game/id6827347294", "storeName": "App Store",
+    "store": "https://apps.apple.com/us/app/band-beat-music-rhythm-game/id6827347294", "storeName": "App Store",
     "store2": "https://appgallery.huawei.com/app/C119588769", "storeName2": "HUAWEI AppGallery"
   },
   {

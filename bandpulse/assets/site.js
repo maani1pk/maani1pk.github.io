@@ -1,4 +1,4 @@
-// BandPulse site: mobile menu, equalizer bars, screenshot lightbox.
+// Band Beat site: mobile menu, equalizer bars, screenshot lightbox.
 (function () {
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('nav');
