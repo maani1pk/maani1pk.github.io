@@ -39,12 +39,13 @@
   },
   {
     "id": "plumtile", "name": "Plumtile: Block Puzzle Game", "featured": true, "page": "/plumtile/",
-    "cats": ["games"], "status": "soon", "statusLabel": "Coming soon · App Store", "owner": "personal",
+    "cats": ["games"], "status": "released", "statusLabel": "Published · App Store", "owner": "personal",
     "platforms": ["iOS (iPhone & iPad)"], "tech": ["Unity", "C#", "Unity IAP", "Google AdMob"], "role": "Solo developer",
     "tagline": "Clear lines, chain combos.",
     "desc": "Block puzzle game for iPhone and iPad: five modes, a 60-level Adventure in six chapters, 30 hand-built puzzles, a daily challenge and extra color themes. Plays offline.",
-    "img": "/assets/img/projects/banners/plumtile.jpg", "fit": "cover", "alt": "Plumtile: block puzzle game",
-    "linkLabel": "Official game site"
+    "img": "/assets/img/projects/banners/plumtile.jpg", "fit": "cover", "alt": "Plumtile: block puzzle game icon and two gameplay screenshots",
+    "linkLabel": "Official game site",
+    "store": "https://apps.apple.com/us/app/plumtile-block-puzzle-game/id6834668107", "storeName": "App Store"
   },
   {
     "id": "yummy-kitchen", "name": "Yummy Kitchen: Cooking Games", "featured": true, "page": "/yummy-kitchen/",

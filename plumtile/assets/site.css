@@ -129,3 +129,8 @@ h1, h2, h3, .brand { font-family: var(--font-head); }
 .doc li { margin: 6px 0; }
 .doc .toc li { margin: 0 0 6px; break-inside: avoid; }
 .ui { font-weight: 700; color: var(--text); white-space: nowrap; }
+
+.badge-store { display: inline-flex; flex-direction: column; justify-content: center; min-width: 210px; padding: 10px 22px; border-radius: 14px; background: var(--gold); color: #1e0630; text-decoration: none; line-height: 1.2; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3); }
+.badge-store small { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #4a1a52; }
+.badge-store strong { font-size: 21px; }
+.badge-store:hover { filter: brightness(1.06); }
